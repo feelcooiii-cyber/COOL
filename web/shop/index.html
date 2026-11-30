@@ -30,7 +30,7 @@ nav a.cta{color:var(--accent-ink);background:var(--accent);padding:6px 14px;bord
 .hero h1{font-size:clamp(28px,5.4vw,46px);line-height:1.25;margin:0 0 12px}
 .hero p{color:var(--sub);font-size:17px;margin:0 auto;max-width:560px}
 .pill{display:inline-block;font-size:13px;color:var(--accent);border:1px solid var(--accent);border-radius:999px;padding:2px 12px;margin-bottom:16px}
-.cards{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:32px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:32px}
 .card{display:block;text-decoration:none;border-radius:18px;overflow:hidden;background:var(--paper);border:1px solid var(--line)}
 .card img{aspect-ratio:16/9;object-fit:cover;width:100%}
 .card img.fit{object-fit:contain;background:#efebe7}
@@ -77,6 +77,13 @@ h2{font-size:clamp(26px,4.4vw,38px);margin:4px 0 8px;line-height:1.25}
 .feat div{background:var(--dark2);border-radius:16px;padding:16px}
 .feat b{display:block;font-size:16px;margin-bottom:4px}
 .feat span{font-size:14px;color:var(--dark-sub)}
+.plug .tabs{background:#ece2d4}
+.plug .tabs button{color:var(--sub)}
+.plug .tabs button[aria-selected="true"]{background:var(--ink);color:var(--paper)}
+.plug .main-img{border-radius:22px;overflow:hidden;cursor:zoom-in;border:0;padding:0;background:none;width:100%}
+.plug .feat div{background:var(--paper);border:1px solid var(--line)}
+.plug .feat span{color:var(--sub)}
+.note{font-size:13px;color:var(--sub);margin-top:14px}
 section.ask{padding:72px 0 80px;text-align:center}
 .ask .box{background:var(--paper);border:1px solid var(--line);border-radius:24px;padding:36px 20px;max-width:720px;margin:0 auto}
 .ask ol{text-align:left;max-width:440px;margin:18px auto 26px;padding-left:22px;color:var(--sub)}
@@ -102,17 +109,18 @@ footer{padding:28px 0 40px;text-align:center;font-size:13px;color:var(--sub)}
 <body>
 <header class="top"><div class="wrap">
   <div class="brand">Cooi 小工作室</div>
-  <nav><a href="#mimi">瞇瞇公仔</a><a href="#dock">SLOPE DOCK</a><a class="cta" href="#ask">我想要</a></nav>
+  <nav><a href="#mimi">瞇瞇公仔</a><a href="#dock">SLOPE DOCK</a><a href="#plug">PLUG STAND</a><a class="cta" href="#ask">我想要</a></nav>
 </div></header>
 
 <main>
 <section class="hero"><div class="wrap">
   <span class="pill">設計中・還沒開賣</span>
-  <h1>兩個小東西，<br>想先聽聽你的意見</h1>
+  <h1>三個小東西，<br>想先聽聽你的意見</h1>
   <p>這是我自己畫、自己設計的作品。如果想要的人夠多，就會開始打樣生產。花 1 分鐘告訴我你喜歡哪一款、覺得多少錢合理。</p>
   <div class="cards">
     <a class="card" href="#mimi"><img class="fit" src="img/mimi_colors.jpg" alt="瞇瞇 MIMI 四款配色"><div><b>瞇瞇 MIMI 公仔</b><span>手繪角色・4 款配色・高 10 cm</span></div></a>
     <a class="card" href="#dock"><img src="img/dock_desk_both.jpg" alt="SLOPE DOCK 兩款放在桌上"><div><b>SLOPE DOCK</b><span>斜面筆電擴充座・自帶副螢幕</span></div></a>
+    <a class="card" href="#plug"><img src="img/port_a.jpg" alt="PLUG STAND 四色防塵塞"><div><b>PLUG STAND</b><span>USB-C 防塵塞・小指托・手機支架</span></div></a>
   </div>
 </div></section>
 
@@ -183,12 +191,34 @@ footer{padding:28px 0 40px;text-align:center;font-size:13px;color:var(--sub)}
   <div class="gallery" id="g-dock"></div>
 </div></section>
 
+<section class="prod plug" id="plug"><div class="wrap">
+  <div class="eyebrow">03 ・ ACCESSORY</div>
+  <h2>PLUG STAND</h2>
+  <p class="lead">插在 USB-C 孔上的矽膠防塵塞，順便當小指托；進階款還能翻開，變成看影片的手機支架。</p>
+  <div class="tabs" role="tablist" id="ptabs">
+    <button role="tab" aria-selected="true" data-v="a">A 防塵塞</button>
+    <button role="tab" aria-selected="false" data-v="b">B 支架款</button>
+    <button role="tab" aria-selected="false" data-v="c">保護殼款</button>
+  </div>
+  <button class="main-img" id="plug-main"><img id="plug-img" src="img/port_a.jpg" alt="PLUG STAND"></button>
+  <div class="split" style="margin-top:24px;align-items:start">
+    <div><h3 id="plug-name" style="margin:0 0 6px;font-size:22px"></h3><p id="plug-desc" style="margin:0;color:var(--sub);font-size:16px"></p></div>
+    <ul class="specs" id="plug-specs" style="margin:0"></ul>
+  </div>
+  <div class="feat">
+    <div><b>整天插著也沒差</b><span>被動式防塵塞，沒有電路，不發熱、不耗電。</span></div>
+    <div><b>單手更好握</b><span>貼齊手機底邊，小指有一個平面可以托。</span></div>
+    <div><b>四種顏色</b><span>奶油白、霧黑、鼠尾草、珊瑚橘。</span></div>
+  </div>
+  <p class="note">塞著時沒辦法插線充電，無線充電可以照常使用。</p>
+</div></section>
+
 <section class="ask" id="ask"><div class="wrap">
   <div class="box">
     <div class="eyebrow">告訴我你的想法</div>
     <h2>想要的話，填 1 分鐘問卷</h2>
     <ol>
-      <li>你比較想要哪一個（或兩個都要）</li>
+      <li>你比較想要哪一個（可以複選）</li>
       <li>喜歡的配色或款式</li>
       <li>覺得多少錢會買</li>
       <li>想收到開賣通知的話，可以留 Email（選填）</li>
@@ -238,6 +268,27 @@ function setDock(v){
 }
 document.getElementById('tabs').addEventListener('click', e => { const b = e.target.closest('button'); if (b) setDock(b.dataset.v); });
 setDock('a');
+
+
+// PLUG STAND 三款
+const PLUG = {
+  a: { name: 'A｜矽膠防塵塞', desc: '一根全矽膠底條，插上後貼齊手機底邊。防塵兼小指托，沒有活動件，軟矽膠不刮手機。',
+       specs: [['尺寸','62 × 8 × 5 mm'],['材質','矽膠＋不鏽鋼插舌'],['適用','USB-C 手機（寬 70 mm 以上）']] },
+  b: { name: 'B｜一片式支架款（主打）', desc: 'A 的所有功能，再加一片可以翻開的背板支架。內嵌鋼片和阻尼鉸鏈，可以停在任意角度，看影片、視訊都適用。',
+       specs: [['尺寸','底條 62 × 8 × 5 mm＋背板 56 × 40 × 2.6 mm'],['角度','後仰 10–20° 可調'],['收合','平貼手機背面，不擋 MagSafe']] },
+  c: { name: '保護殼＋帶線防塵塞', desc: '薄矽膠保護殼，殼底附一顆小塞子，用細繩跟殼做成一體，拔下來充電也不會弄丟。',
+       specs: [['材質','矽膠殼＋矽膠塞'],['機型','先做 iPhone 16 Pro'],['塞頭','跟殼底幾乎齊平，外型乾淨']] }
+};
+function setPlug(v){
+  document.querySelectorAll('#ptabs button').forEach(x => x.setAttribute('aria-selected', x.dataset.v === v));
+  const P = PLUG[v];
+  document.getElementById('plug-img').src = 'img/port_' + v + '.jpg';
+  document.getElementById('plug-name').textContent = P.name;
+  document.getElementById('plug-desc').textContent = P.desc;
+  document.getElementById('plug-specs').innerHTML = P.specs.map(([k,t]) => `<li><b>${k}</b><span>${t}</span></li>`).join('');
+}
+document.getElementById('ptabs').addEventListener('click', e => { const b = e.target.closest('button'); if (b) setPlug(b.dataset.v); });
+setPlug('a');
 
 // 點圖放大
 const lb = document.getElementById('lb');
