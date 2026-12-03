@@ -28,3 +28,13 @@ for prod, n in cnt.most_common(40):
 for prod in cnt:
     if prod in ("UNF", "UDF", "SPF", "UNQ", "NQF") or prod.startswith("U") or "N" in prod[:1]:
         print(prod, samples[prod])
+print("=== US index ===")
+for prod in ("UNF", "SPF", "UDF", "SXF"):
+    if prod in cnt:
+        print("%-5s n=%6d vol=%6d t=%06d-%06d months=%s" % (prod, cnt[prod], vol[prod], tmin[prod], tmax[prod], dict(months[prod])))
+hours = collections.Counter()
+for line in text[1:]:
+    p = line.split(",")
+    if len(p) > 5 and p[1].strip() == "UNF" and "/" not in p[2]:
+        hours[int(p[3]) // 10000] += 1
+print("UNF by hour", sorted(hours.items()))
