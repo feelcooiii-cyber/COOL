@@ -1,0 +1,10 @@
+name: 臨時查期交所商品
+on:
+  push:
+    paths: [".github/workflows/probe.yml", "tools/probe_taifex.py"]
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -I tools/probe_taifex.py
