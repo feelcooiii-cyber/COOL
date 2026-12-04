@@ -79,7 +79,8 @@ h2{font-size:clamp(26px,4.4vw,38px);margin:4px 0 8px;line-height:1.25}
 .feat span{font-size:14px;color:var(--dark-sub)}
 .plug .tabs{background:#ece2d4}
 .plug .tabs button{color:var(--sub)}
-.plug .tabs button[aria-selected="true"]{background:var(--ink);color:var(--paper)}
+.plug .tabs button[aria-selected="true"]{background:var(--paper);color:var(--ink);border:1px solid var(--line)}
+.plug .tabs{gap:6px;background:none;padding:0}
 .plug .main-img{border-radius:22px;overflow:hidden;cursor:zoom-in;border:0;padding:0;background:none;width:100%}
 .plug .feat div{background:var(--paper);border:1px solid var(--line)}
 .plug .feat span{color:var(--sub)}
@@ -199,16 +200,13 @@ footer{padding:28px 0 40px;text-align:center;font-size:13px;color:var(--sub)}
   <div class="eyebrow">03 ・ ACCESSORY</div>
   <h2>PLUG STAND</h2>
   <p class="lead">插在 USB-C 孔上的矽膠防塵塞，順便當小指托；進階款還能翻開，變成看影片的手機支架。</p>
-  <div class="tabs" role="tablist" id="ptabs">
-    <button role="tab" aria-selected="true" data-v="a">A 防塵塞</button>
-    <button role="tab" aria-selected="false" data-v="b">B 支架款</button>
-    <button role="tab" aria-selected="false" data-v="c">保護殼款</button>
+  <div class="tabs" id="ptabs" style="margin-bottom:8px">
+    <a href="#plug-a" style="text-decoration:none"><button tabindex="-1" aria-selected="true">A 防塵塞</button></a>
+    <a href="#plug-b" style="text-decoration:none"><button tabindex="-1" aria-selected="true">B 支架款</button></a>
+    <a href="#plug-c" style="text-decoration:none"><button tabindex="-1" aria-selected="true">保護殼款</button></a>
   </div>
-  <button class="main-img" id="plug-main"><img id="plug-img" src="img/port_a.jpg" alt="PLUG STAND"></button>
-  <div class="split" style="margin-top:24px;align-items:start">
-    <div><h3 id="plug-name" style="margin:0 0 6px;font-size:22px"></h3><p id="plug-desc" style="margin:0;color:var(--sub);font-size:16px"></p></div>
-    <ul class="specs" id="plug-specs" style="margin:0"></ul>
-  </div>
+  <p style="margin:0 0 20px;color:var(--sub);font-size:15px">共三款，往下看 ↓</p>
+  <div id="plug-list"></div>
   <div class="feat">
     <div><b>整天插著也沒差</b><span>被動式防塵塞，沒有電路，不發熱、不耗電。</span></div>
     <div><b>單手更好握</b><span>貼齊手機底邊，小指有一個平面可以托。</span></div>
@@ -368,16 +366,14 @@ const PLUG = {
   c: { name: '保護殼＋帶線防塵塞', desc: '薄矽膠保護殼，殼底附一顆小塞子，用細繩跟殼做成一體，拔下來充電也不會弄丟。',
        specs: [['材質','矽膠殼＋矽膠塞'],['機型','先做 iPhone 16 Pro'],['塞頭','跟殼底幾乎齊平，外型乾淨']] }
 };
-function setPlug(v){
-  document.querySelectorAll('#ptabs button').forEach(x => x.setAttribute('aria-selected', x.dataset.v === v));
-  const P = PLUG[v];
-  document.getElementById('plug-img').src = 'img/port_' + v + '.jpg';
-  document.getElementById('plug-name').textContent = P.name;
-  document.getElementById('plug-desc').textContent = P.desc;
-  document.getElementById('plug-specs').innerHTML = P.specs.map(([k,t]) => `<li><b>${k}</b><span>${t}</span></li>`).join('');
-}
-document.getElementById('ptabs').addEventListener('click', e => { const b = e.target.closest('button'); if (b) setPlug(b.dataset.v); });
-setPlug('a');
+document.getElementById('plug-list').innerHTML = Object.entries(PLUG).map(([v,P]) => `
+  <div id="plug-${v}" style="margin-bottom:44px;scroll-margin-top:70px">
+    <button class="main-img"><img src="img/port_${v}.jpg" alt="${P.name}" style="width:100%"></button>
+    <div class="split" style="margin-top:20px;align-items:start">
+      <div><h3 style="margin:0 0 6px;font-size:22px">${P.name}</h3><p style="margin:0;color:var(--sub);font-size:16px">${P.desc}</p></div>
+      <ul class="specs" style="margin:0">${P.specs.map(([k,t]) => `<li><b>${k}</b><span>${t}</span></li>`).join('')}</ul>
+    </div>
+  </div>`).join('');
 
 
 // 打工仔的一天動畫示意
