@@ -30,7 +30,7 @@ nav a.cta{color:var(--accent-ink);background:var(--accent);padding:6px 14px;bord
 .hero h1{font-size:clamp(28px,5.4vw,46px);line-height:1.25;margin:0 0 12px}
 .hero p{color:var(--sub);font-size:17px;margin:0 auto;max-width:560px}
 .pill{display:inline-block;font-size:13px;color:var(--accent);border:1px solid var(--accent);border-radius:999px;padding:2px 12px;margin-bottom:16px}
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:32px}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:32px}
 .card{display:block;text-decoration:none;border-radius:18px;overflow:hidden;background:var(--paper);border:1px solid var(--line)}
 .card img{aspect-ratio:16/9;object-fit:cover;width:100%}
 .card img.fit{object-fit:contain;background:#efebe7}
@@ -84,6 +84,9 @@ h2{font-size:clamp(26px,4.4vw,38px);margin:4px 0 8px;line-height:1.25}
 .plug .feat div{background:var(--paper);border:1px solid var(--line)}
 .plug .feat span{color:var(--sub)}
 .note{font-size:13px;color:var(--sub);margin-top:14px}
+.wk-anim{border-radius:22px;overflow:hidden;border:1px solid var(--line);background:#f3ece2}
+.wk-anim svg{display:block;width:100%;height:auto}
+.wk-cap{font-size:13px;color:var(--sub);text-align:center;padding:4px 0 12px}
 section.ask{padding:72px 0 80px;text-align:center}
 .ask .box{background:var(--paper);border:1px solid var(--line);border-radius:24px;padding:36px 20px;max-width:720px;margin:0 auto}
 .ask ol{text-align:left;max-width:440px;margin:18px auto 26px;padding-left:22px;color:var(--sub)}
@@ -109,18 +112,19 @@ footer{padding:28px 0 40px;text-align:center;font-size:13px;color:var(--sub)}
 <body>
 <header class="top"><div class="wrap">
   <div class="brand">Cooi 小工作室</div>
-  <nav><a href="#mimi">瞇瞇公仔</a><a href="#dock">SLOPE DOCK</a><a href="#plug">PLUG STAND</a><a class="cta" href="#ask">我想要</a></nav>
+  <nav><a href="#mimi">瞇瞇公仔</a><a href="#dock">SLOPE DOCK</a><a href="#plug">PLUG STAND</a><a href="#walker">上班小人</a><a class="cta" href="#ask">我想要</a></nav>
 </div></header>
 
 <main>
 <section class="hero"><div class="wrap">
   <span class="pill">設計中・還沒開賣</span>
-  <h1>三個小東西，<br>想先聽聽你的意見</h1>
+  <h1>四個小東西，<br>想先聽聽你的意見</h1>
   <p>這是我自己畫、自己設計的作品。如果想要的人夠多，就會開始打樣生產。花 1 分鐘告訴我你喜歡哪一款、覺得多少錢合理。</p>
   <div class="cards">
     <a class="card" href="#mimi"><img class="fit" src="img/mimi_colors.jpg" alt="瞇瞇 MIMI 四款配色"><div><b>瞇瞇 MIMI 公仔</b><span>手繪角色・4 款配色・高 10 cm</span></div></a>
     <a class="card" href="#dock"><img src="img/dock_desk_both.jpg" alt="SLOPE DOCK 兩款放在桌上"><div><b>SLOPE DOCK</b><span>斜面筆電擴充座・自帶副螢幕</span></div></a>
     <a class="card" href="#plug"><img src="img/port_a.jpg" alt="PLUG STAND 四色防塵塞"><div><b>PLUG STAND</b><span>USB-C 防塵塞・小指托・手機支架</span></div></a>
+    <a class="card" href="#walker"><img src="img/walker_front.jpg" alt="上班進度小人" style="object-position:50% 62%"><div><b>上班進度小人</b><span>夾在螢幕上・看小人走路就知道幾點下班</span></div></a>
   </div>
 </div></section>
 
@@ -213,6 +217,91 @@ footer{padding:28px 0 40px;text-align:center;font-size:13px;color:var(--sub)}
   <p class="note">塞著時沒辦法插線充電，無線充電可以照常使用。</p>
 </div></section>
 
+<section class="prod" id="walker" style="background:var(--paper);border-top:1px solid var(--line)"><div class="wrap">
+  <div class="eyebrow">04 ・ DESK TOY</div>
+  <h2>上班進度小人</h2>
+  <p class="lead">夾在螢幕上方的一條小軌道。早上 9 點小人從公司出發，每 5 分鐘走一小步，中午在便當攤坐下休息，18 點走到家門口。抬頭看一眼，就知道今天還剩多少。</p>
+  <div class="wk-anim" aria-label="動畫示意：小人從公司走回家">
+    <svg viewBox="0 0 1000 300" role="img">
+      <defs>
+        <linearGradient id="wkwood" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#e2bd8c"/><stop offset="1" stop-color="#c99a62"/></linearGradient>
+        <filter id="wkglow" x="-10%" y="-200%" width="120%" height="500%"><feGaussianBlur stdDeviation="6"/></filter>
+      </defs>
+      <rect x="0" y="0" width="1000" height="300" fill="#f3ece2"/>
+      <!-- 螢幕 -->
+      <rect x="70" y="236" width="860" height="64" fill="#2b2c30"/><rect x="82" y="244" width="836" height="56" fill="#c9cfd6"/>
+      <!-- 底座：木頭兩端 + 深色軌道 -->
+      <rect x="60" y="196" width="880" height="44" rx="6" fill="url(#wkwood)"/>
+      <rect x="150" y="180" width="760" height="40" rx="3" fill="#3a3c41"/>
+      <g id="wkticks" fill="#c7c9cc" font-size="14" font-family="Inter,system-ui,sans-serif" text-anchor="middle"></g>
+      <rect id="wkglowbar" x="150" y="226" width="0" height="7" rx="3" fill="#ffb44d" filter="url(#wkglow)" opacity=".9"/>
+      <rect id="wkbar" x="150" y="226" width="0" height="7" rx="3" fill="#ffc46b"/>
+      <!-- 家 -->
+      <g transform="translate(64,96)">
+        <rect x="8" y="44" width="80" height="62" fill="#f5ead8" stroke="#d9c6a8"/>
+        <path d="M0 48 L48 6 L96 48 Z" fill="#c0503c"/><rect x="66" y="10" width="10" height="22" fill="#b0452f"/>
+        <rect x="18" y="58" width="16" height="14" fill="#a5835c"/><rect x="54" y="74" width="20" height="32" fill="#a5835c"/>
+      </g>
+      <!-- 公司 -->
+      <g transform="translate(872,70)">
+        <rect x="0" y="12" width="56" height="112" fill="#9a9ea4"/><rect x="-4" y="4" width="64" height="12" fill="#b7bbc0"/>
+        <g fill="#6e737a"><rect x="8" y="28" width="10" height="10"/><rect x="23" y="28" width="10" height="10"/><rect x="38" y="28" width="10" height="10"/>
+        <rect x="8" y="48" width="10" height="10"/><rect x="23" y="48" width="10" height="10"/><rect x="38" y="48" width="10" height="10"/>
+        <rect x="8" y="68" width="10" height="10"/><rect x="23" y="68" width="10" height="10"/><rect x="38" y="68" width="10" height="10"/>
+        <rect x="20" y="96" width="16" height="28"/></g>
+      </g>
+      <!-- 便當攤（12–13 點） -->
+      <g id="wkstall">
+        <rect x="0" y="-62" width="4" height="62" fill="#9b7a52"/><rect x="62" y="-62" width="4" height="62" fill="#9b7a52"/>
+        <path d="M-6 -74 H72 V-58 H-6 Z" fill="#fff"/><path d="M-6 -74 H7 V-58 H-6 Z M20 -74 H33 V-58 H20 Z M46 -74 H59 V-58 H46 Z" fill="#d1493b"/>
+        <rect x="0" y="-30" width="66" height="30" fill="#c99a62"/><rect x="6" y="-38" width="22" height="8" rx="2" fill="#3b3f46"/><rect x="36" y="-40" width="12" height="10" rx="2" fill="#efe6d6"/>
+        <rect x="-20" y="-14" width="16" height="4" rx="2" fill="#8a6a45"/><rect x="-14" y="-10" width="4" height="10" fill="#8a6a45"/>
+      </g>
+      <!-- 小人 -->
+      <g id="wkman">
+        <g id="wkpose">
+          <ellipse cx="0" cy="0" rx="13" ry="3.5" fill="#2e3035"/>
+          <g id="wkbody">
+            <g id="wklegs" fill="#2c2f36">
+              <rect id="wkl1" x="-6" y="-20" width="6" height="20" rx="2"/>
+              <rect id="wkl2" x="1" y="-20" width="6" height="20" rx="2"/>
+            </g>
+            <rect x="-11" y="-46" width="22" height="30" rx="7" fill="#e3a93a"/>
+            <rect x="-2" y="-40" width="3" height="10" rx="1" fill="#3d6fae"/>
+            <circle cx="0" cy="-60" r="15" fill="#f6dcc4"/>
+            <path d="M-15 -62 A15 15 0 0 1 15 -62 Q0 -70 -15 -62 Z" fill="#2c2d31"/>
+            <circle cx="-8" cy="-55" r="2.6" fill="#f2a5a0" opacity=".8"/><circle cx="8" cy="-55" r="2.6" fill="#f2a5a0" opacity=".8"/>
+            <g id="wkcase"><rect x="-22" y="-26" width="13" height="10" rx="2" fill="#7a4c2c"/></g>
+          </g>
+        </g>
+        <g id="wksweat" opacity="0" fill="#7cb6e6"><circle cx="-6" cy="-58" r="2.2"/><circle cx="4" cy="-64" r="2.2"/><circle cx="14" cy="-58" r="2.2"/></g>
+      </g>
+      <rect id="wkcase2" x="0" y="170" width="13" height="10" rx="2" fill="#7a4c2c" opacity="0"/>
+      <!-- 時鐘與說明 -->
+      <text id="wkclock" x="500" y="44" text-anchor="middle" font-size="34" font-weight="700" font-family="Inter,system-ui,sans-serif" fill="#3a2e26">09:00</text>
+      <text id="wklabel" x="500" y="74" text-anchor="middle" font-size="17" fill="#7b6b5f">從公司出發</text>
+    </svg>
+    <div class="wk-cap">動畫示意（實際速度：每 5 分鐘走一小步）</div>
+  </div>
+  <button class="main-img" style="border:0;padding:0;background:none;width:100%;cursor:zoom-in;border-radius:22px;overflow:hidden;margin-top:20px"><img src="img/walker_front.jpg" alt="上班進度小人 正面外觀與尺寸" style="width:100%"></button>
+  <div class="split" style="margin-top:24px;align-items:start">
+    <div>
+      <h3 style="margin:0 0 6px;font-size:22px">小人的四個動作</h3>
+      <p style="margin:0;color:var(--sub);font-size:16px">走路、午休坐在小凳上、下班走到家門口。超過下班時間還沒關，小人會累倒、公事包掉在地上，燈條變紅提醒你該走了。</p>
+    </div>
+    <ul class="specs" style="margin:0">
+      <li><b>尺寸</b><span>寬 50 × 深 7.5 × 高 11 cm</span></li>
+      <li><b>小人</b><span>約 5 cm 高，磁吸在軌道上</span></li>
+      <li><b>安裝</b><span>螢幕夾具，像 webcam 一樣夾上去</span></li>
+      <li><b>時間</b><span>上下班時間可以自己設定</span></li>
+      <li><b>供電</b><span>USB-C</span></li>
+    </ul>
+  </div>
+  <div class="gallery" style="grid-template-columns:1fr">
+    <button class="wide" style="grid-column:1/-1"><img loading="lazy" src="img/walker_poses.jpg" alt="小人的四個動作" style="aspect-ratio:auto"></button>
+  </div>
+</div></section>
+
 <section class="ask" id="ask"><div class="wrap">
   <div class="box">
     <div class="eyebrow">告訴我你的想法</div>
@@ -289,6 +378,58 @@ function setPlug(v){
 }
 document.getElementById('ptabs').addEventListener('click', e => { const b = e.target.closest('button'); if (b) setPlug(b.dataset.v); });
 setPlug('a');
+
+
+// 上班進度小人動畫示意
+(function(){
+  const X0 = 840, X1 = 190, H0 = 9, H1 = 18;            // 9:00 在右邊公司，18:00 在左邊家
+  const xOf = h => X0 - (Math.min(h, H1) - H0) / (H1 - H0) * (X0 - X1);
+  const $ = id => document.getElementById(id);
+  const ticks = $('wkticks'); let t = '';
+  for (let h = 0; h <= 9; h++) { const x = X0 - h * (X0 - X1) / 9;
+    t += `<rect x="${x-1}" y="181" width="2" height="${h%3?8:13}"/><text x="${x}" y="212">${h}</text>`; }
+  ticks.innerHTML = t;
+  $('wkstall').setAttribute('transform', `translate(${xOf(12.9)},180)`);
+  const man = $('wkman'), pose = $('wkpose'), l1 = $('wkl1'), l2 = $('wkl2'), bar = $('wkbar'), glow = $('wkglowbar'),
+        clock = $('wkclock'), label = $('wklabel'), sweat = $('wksweat'), cs = $('wkcase'), cs2 = $('wkcase2');
+  const LOOP = 17;   // 秒
+  function frame(sec){
+    const t = sec % LOOP; let h, state;
+    if (t < 13) { h = H0 + t / 13 * 9; }                   // 9:00 → 18:00
+    else if (t < 14.5) { h = H1 + (t - 13) / 1.5 * 0.5; }  // 18:00 → 18:30 在家門口
+    else { h = 18.5 + (t - 14.5) / 2.5 * 1.5; }            // 加班
+    const over = t >= 14.5;
+    state = h < 12 ? 'walk' : h < 13 ? 'lunch' : h < 18 ? 'walk' : over ? 'over' : 'home';
+    // 每 5 分鐘一小步：位置量化 + 抬腳
+    const stepH = 1/6, q = Math.floor((Math.min(h,H1) - H0) / stepH), frac = ((Math.min(h,H1) - H0) / stepH) % 1;
+    let x = xOf(H0 + q * stepH) - (frac > .6 ? (frac - .6) / .4 : 0) * (X0 - X1) / 9 * stepH;
+    if (state === 'lunch') x = xOf(12.9) - 10;
+    const y = state === 'lunch' ? 168 : 180;
+    man.setAttribute('transform', `translate(${x},${y})`);
+    const sw = state === 'walk' && frac > .6 ? Math.sin((frac - .6) / .4 * Math.PI) * 22 : 0;
+    l1.setAttribute('transform', state === 'lunch' ? 'rotate(-80 -3 -20)' : `rotate(${sw} -3 -20)`);
+    l2.setAttribute('transform', state === 'lunch' ? 'rotate(-80 4 -20)' : `rotate(${-sw} 4 -20)`);
+    pose.setAttribute('transform', state === 'over' ? 'translate(34,-2) rotate(-90)' : '');
+    sweat.setAttribute('opacity', state === 'over' ? (0.6 + 0.4*Math.sin(sec*6)) : 0);
+    sweat.setAttribute('transform', 'translate(10,46)');
+    cs.setAttribute('opacity', state === 'over' ? 0 : 1);
+    cs2.setAttribute('opacity', state === 'over' ? 1 : 0); cs2.setAttribute('x', x + 48);
+    // 燈條：從公司往家亮
+    const bx = xOf(h), w = X0 - bx; bar.setAttribute('x', bx); bar.setAttribute('width', w); glow.setAttribute('x', bx); glow.setAttribute('width', w);
+    const c = over ? '#ff5a4f' : '#ffc46b'; bar.setAttribute('fill', c); glow.setAttribute('fill', over ? '#ff3b30' : '#ffb44d');
+    const hh = Math.floor(h), mm = Math.floor((h - hh) * 60 / 5) * 5;
+    clock.textContent = String(hh).padStart(2,'0') + ':' + String(mm).padStart(2,'0');
+    clock.setAttribute('fill', over ? '#d1493b' : '#3a2e26');
+    label.textContent = { walk: h < 9.3 ? '從公司出發' : '上班中，每 5 分鐘走一小步', lunch: '午休：坐在便當攤的小凳上',
+                          home: '下班：走到家門口', over: '加班：累倒、燈條變紅' }[state];
+  }
+  const reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (reduce) { frame(7); return; }
+  let start = null, vis = true;
+  const io = 'IntersectionObserver' in window ? new IntersectionObserver(e => vis = e[0].isIntersecting) : null;
+  if (io) io.observe(document.querySelector('.wk-anim'));
+  (function loop(ts){ if (start === null) start = ts; if (vis) frame((ts - start) / 1000); requestAnimationFrame(loop); })(performance.now());
+})();
 
 // 點圖放大
 const lb = document.getElementById('lb');
