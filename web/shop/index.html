@@ -88,6 +88,10 @@ h2{font-size:clamp(26px,4.4vw,38px);margin:4px 0 8px;line-height:1.25}
 .wk-anim{border-radius:22px;overflow:hidden;border:1px solid var(--line);background:#f3ece2}
 .wk-anim svg{display:block;width:100%;height:auto}
 .wk-cap{font-size:13px;color:var(--sub);text-align:center;padding:4px 0 12px}
+#bolt .bolt-g{grid-template-columns:repeat(3,1fr)}
+#bolt .bolt-g button{background:none}
+#bolt .bolt-g img{aspect-ratio:4/5;object-fit:cover;object-position:50% 100%}
+@media (max-width:760px){#bolt .bolt-g{grid-template-columns:1fr 1fr}}
 section.ask{padding:72px 0 80px;text-align:center}
 .ask .box{background:var(--paper);border:1px solid var(--line);border-radius:24px;padding:36px 20px;max-width:720px;margin:0 auto}
 .ask ol{text-align:left;max-width:440px;margin:18px auto 26px;padding-left:22px;color:var(--sub)}
@@ -113,19 +117,20 @@ footer{padding:28px 0 40px;text-align:center;font-size:13px;color:var(--sub)}
 <body>
 <header class="top"><div class="wrap">
   <div class="brand">Cooi 小工作室</div>
-  <nav><a href="#mimi">瞇瞇公仔</a><a href="#dock">SLOPE DOCK</a><a href="#plug">PLUG STAND</a><a href="#walker">打工仔的一天</a><a class="cta" href="#ask">我想要</a></nav>
+  <nav><a href="#mimi">瞇瞇公仔</a><a href="#dock">SLOPE DOCK</a><a href="#plug">PLUG STAND</a><a href="#walker">打工仔的一天</a><a href="#bolt">BOLT 項鍊</a><a class="cta" href="#ask">我想要</a></nav>
 </div></header>
 
 <main>
 <section class="hero"><div class="wrap">
   <span class="pill">設計中・還沒開賣</span>
-  <h1>四個小東西，<br>想先聽聽你的意見</h1>
+  <h1>五個小東西，<br>想先聽聽你的意見</h1>
   <p>這是我自己畫、自己設計的作品。如果想要的人夠多，就會開始打樣生產。花 1 分鐘告訴我你喜歡哪一款、覺得多少錢合理。</p>
   <div class="cards">
     <a class="card" href="#mimi"><img class="fit" src="img/mimi_colors.jpg" alt="瞇瞇 MIMI 四款配色"><div><b>瞇瞇 MIMI 公仔</b><span>手繪角色・4 款配色・高 10 cm</span></div></a>
     <a class="card" href="#dock"><img src="img/dock_desk_both.jpg" alt="SLOPE DOCK 兩款放在桌上"><div><b>SLOPE DOCK</b><span>斜面筆電擴充座・自帶副螢幕</span></div></a>
     <a class="card" href="#plug"><img src="img/port_a.jpg" alt="PLUG STAND 四色防塵塞"><div><b>PLUG STAND</b><span>USB-C 防塵塞・小指托・手機支架</span></div></a>
     <a class="card" href="#walker"><img src="img/walker_front.jpg" alt="打工仔的一天" style="object-position:50% 62%"><div><b>打工仔的一天</b><span>夾在螢幕上・看打工仔走路就知道幾點下班</span></div></a>
+    <a class="card" href="#bolt"><img src="img/neck_stone.jpg" alt="BOLT 閃電項鍊" style="object-position:50% 45%"><div><b>BOLT 閃電項鍊</b><span>幾何閃電墜子・淺藍方形寶石・皮繩</span></div></a>
   </div>
 </div></section>
 
@@ -297,6 +302,30 @@ footer{padding:28px 0 40px;text-align:center;font-size:13px;color:var(--sub)}
   </div>
   <div class="gallery" style="grid-template-columns:1fr">
     <button class="wide" style="grid-column:1/-1"><img loading="lazy" src="img/walker_poses.jpg" alt="打工仔的四個動作" style="aspect-ratio:auto"></button>
+  </div>
+</div></section>
+
+<section class="prod dock" id="bolt"><div class="wrap">
+  <div class="eyebrow">05 ・ JEWELRY</div>
+  <h2>BOLT 閃電項鍊</h2>
+  <p class="lead">一道折線閃電，中間夾著一顆淺藍色長方形寶石。線條俐落、不花俏，配針織衫或襯衫都好搭，男生女生都能戴。</p>
+  <button class="main-img"><img src="img/neck_dark.jpg" alt="BOLT 閃電項鍊 產品照" style="width:100%;max-height:760px;object-fit:cover"></button>
+  <div class="split" style="margin-top:24px;align-items:start">
+    <div>
+      <h3 style="margin:0 0 6px;font-size:22px">設計重點</h3>
+      <p style="margin:0;color:var(--dark-sub);font-size:16px">寶石用兩段金屬框從上下夾住，正面看得到完整的切面；下方拉出一道尖角，像閃電劃過。墜頭是黑色小環，跟皮繩同色，戴起來只看得到墜子本身。</p>
+    </div>
+    <ul class="specs" style="margin:0">
+      <li><b>墜子</b><span>高約 4.5 cm</span></li>
+      <li><b>寶石</b><span>淺藍色祖母綠切工，約 11 × 19 mm</span></li>
+      <li><b>金屬</b><span>銀白色金屬，鏡面拋光（材質打樣中）</span></li>
+      <li><b>鍊子</b><span>黑色皮繩，約 Ø1.2 mm</span></li>
+    </ul>
+  </div>
+  <div class="gallery bolt-g">
+    <button><img loading="lazy" src="img/neck_wear.jpg" alt="佩戴效果"></button>
+    <button><img loading="lazy" src="img/neck_close.jpg" alt="墜子近拍"></button>
+    <button><img loading="lazy" src="img/neck_stone.jpg" alt="擺拍"></button>
   </div>
 </div></section>
 
