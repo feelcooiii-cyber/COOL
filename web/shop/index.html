@@ -92,6 +92,11 @@ h2{font-size:clamp(26px,4.4vw,38px);margin:4px 0 8px;line-height:1.25}
 #bolt .bolt-g button{background:none}
 #bolt .bolt-g img{aspect-ratio:4/5;object-fit:cover;object-position:50% 100%}
 @media (max-width:760px){#bolt .bolt-g{grid-template-columns:1fr 1fr}}
+section.contact{padding:72px 0;text-align:center}
+.contact .box{background:var(--ink);color:var(--paper);border-radius:24px;padding:36px 20px;max-width:720px;margin:0 auto}
+.contact .lead{color:#d9cfc4}
+.contact .eyebrow{color:#f0a57f}
+.contact .mail{margin-top:14px;font-size:16px;letter-spacing:.02em;color:#d9cfc4;user-select:all}
 section.ask{padding:72px 0 80px;text-align:center}
 .ask .box{background:var(--paper);border:1px solid var(--line);border-radius:24px;padding:36px 20px;max-width:720px;margin:0 auto}
 .ask ol{text-align:left;max-width:440px;margin:18px auto 26px;padding-left:22px;color:var(--sub)}
@@ -117,14 +122,14 @@ footer{padding:28px 0 40px;text-align:center;font-size:13px;color:var(--sub)}
 <body>
 <header class="top"><div class="wrap">
   <div class="brand">Cooi 小工作室</div>
-  <nav><a href="#mimi">瞇瞇公仔</a><a href="#dock">SLOPE DOCK</a><a href="#plug">PLUG STAND</a><a href="#walker">打工仔的一天</a><a href="#bolt">BOLT 項鍊</a><a class="cta" href="#ask">我想要</a></nav>
+  <nav><a href="#mimi">瞇瞇公仔</a><a href="#dock">SLOPE DOCK</a><a href="#plug">PLUG STAND</a><a href="#walker">打工仔的一天</a><a href="#bolt">BOLT 項鍊</a><a class="cta" href="#contact">聯絡我</a></nav>
 </div></header>
 
 <main>
 <section class="hero"><div class="wrap">
   <span class="pill">設計中・還沒開賣</span>
   <h1>五個小東西，<br>想先聽聽你的意見</h1>
-  <p>這是我自己畫、自己設計的作品。如果想要的人夠多，就會開始打樣生產。花 1 分鐘告訴我你喜歡哪一款、覺得多少錢合理。</p>
+  <p>這是我自己畫、自己設計的作品。如果想要的人夠多，就會開始打樣生產。喜歡哪一款、覺得多少錢合理，都歡迎寫信告訴我。</p>
   <div class="cards">
     <a class="card" href="#mimi"><img class="fit" src="img/mimi_colors.jpg" alt="瞇瞇 MIMI 四款配色"><div><b>瞇瞇 MIMI 公仔</b><span>手繪角色・4 款配色・高 10 cm</span></div></a>
     <a class="card" href="#dock"><img src="img/dock_desk_both.jpg" alt="SLOPE DOCK 兩款放在桌上"><div><b>SLOPE DOCK</b><span>斜面筆電擴充座・自帶副螢幕</span></div></a>
@@ -329,34 +334,23 @@ footer{padding:28px 0 40px;text-align:center;font-size:13px;color:var(--sub)}
   </div>
 </div></section>
 
-<section class="ask" id="ask"><div class="wrap">
+</main>
+
+<section class="contact" id="contact"><div class="wrap">
   <div class="box">
-    <div class="eyebrow">告訴我你的想法</div>
-    <h2>想要的話，填 1 分鐘問卷</h2>
-    <ol>
-      <li>你比較想要哪一個（可以複選）</li>
-      <li>喜歡的配色或款式</li>
-      <li>覺得多少錢會買</li>
-      <li>想收到開賣通知的話，可以留 Email（選填）</li>
-    </ol>
-    <a class="btn" id="formBtn" href="#" target="_blank" rel="noopener">填寫問卷</a>
-    <div class="small" id="formNote">不用登入，填完就好。Email 只用來通知開賣，不會公開。</div>
+    <div class="eyebrow">合作洽詢</div>
+    <h2>想一起開發，或是談合作？</h2>
+    <p class="lead" style="margin:0 auto 22px">歡迎工廠、代工、設計夥伴、通路和品牌來信。打樣、開模、少量客製或聯名，都可以聊聊。也歡迎一般顧客寄信給我建議。</p>
+    <a class="btn" id="mailBtn" href="#contact">寄信給我</a>
+    <div class="mail" id="mailTxt">feelcooiii [at] gmail.com</div>
   </div>
 </div></section>
-</main>
 
 <footer>© 2026 Cooi 小工作室・圖片為 3D 設計稿，實際商品以打樣為準</footer>
 
 <div class="lb" id="lb"><img alt=""></div>
 
 <script>
-// ↓↓↓ 把 Google 表單的分享網址貼在引號中間 ↓↓↓
-const FORM_URL = "https://forms.gle/Yfw6nNdjKjdbw9v8A";
-
-const fb = document.getElementById('formBtn');
-if (FORM_URL) { fb.href = FORM_URL; }
-else { fb.classList.add('off'); fb.textContent = '問卷即將開放'; fb.removeAttribute('href');
-  document.getElementById('formNote').textContent = '問卷準備中，過幾天再回來看看。'; }
 
 // 公仔配色：奶茶看 3D，其他色看照片
 const viewer = document.getElementById('viewer'), cut = document.getElementById('cut'), hint = document.getElementById('hint');
@@ -455,6 +449,12 @@ document.getElementById('plug-list').innerHTML = Object.entries(PLUG).map(([v,P]
   if (io) io.observe(document.querySelector('.wk-anim'));
   (function loop(ts){ if (start === null) start = ts; if (vis) frame((ts - start) / 1000); requestAnimationFrame(loop); })(performance.now());
 })();
+
+// 合作信箱：拆開組合，降低被機器人抓取
+(function(){ const a = ['feel','cooiii'].join(''), d = ['gmail','com'].join('.'), m = a + '@' + d;
+  const b = document.getElementById('mailBtn');
+  b.href = 'mailto:' + m + '?subject=' + encodeURIComponent('合作洽詢：');
+  document.getElementById('mailTxt').textContent = m; })();
 
 // 點圖放大
 const lb = document.getElementById('lb');
