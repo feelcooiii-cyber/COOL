@@ -145,7 +145,7 @@ footer{padding:28px 0 40px;text-align:center;font-size:13px;color:var(--sub)}
 <body>
 <header class="top"><div class="wrap">
   <a class="brand" href="#" aria-label="Cooi 小工作室 回到頂端"><img src="img/brand/logo.svg" alt="" width="20" height="36"><span>Cooi 小工作室</span></a>
-  <nav><a href="#mimi">瞇瞇公仔</a><a href="#dock">SLOPE DOCK</a><a href="#plug">PLUG STAND</a><a href="#walker">打工仔的一天</a><a href="#bolt">BOLT 項鍊</a><a class="cta" href="#contact">聯絡我</a></nav>
+  <nav><a href="#mimi">瞇瞇公仔</a><a href="#dock">SLOPE DOCK</a><a href="#plug">PLUG STAND</a><a href="#walker">打工仔的一天</a><a href="#bolt">BOLT 項鍊</a><a href="#about">關於我</a><a class="cta" href="#contact">聯絡我</a></nav>
 </div></header>
 
 <main>
@@ -364,6 +364,18 @@ footer{padding:28px 0 40px;text-align:center;font-size:13px;color:var(--sub)}
 
 </main>
 
+<section class="about" id="about"><div class="wrap">
+  <div class="about-in">
+    <img src="img/brand/logo.svg" alt="" class="about-logo">
+    <div>
+      <div class="eyebrow">關於我</div>
+      <h2>一個機構工程師的小工作室</h2>
+      <p>我是 Cooi，做了 13 年產品開發，從產品設計走到機構設計，現在是電腦周邊產品的高級機構設計師。這裡放的是我下班後自己想、自己畫的東西。</p>
+      <ul class="skills"><li>結構設計</li><li>模具・量產</li><li>熱模擬</li><li>產品渲染</li></ul>
+    </div>
+  </div>
+</div></section>
+
 <section class="contact" id="contact"><div class="wrap">
   <div class="box">
     <img src="img/brand/logo_white.svg" alt="Cooi 小工作室 LOGO" style="height:64px;width:auto;margin:0 auto 18px">
@@ -487,7 +499,7 @@ document.getElementById('plug-list').innerHTML = Object.entries(PLUG).map(([v,P]
 
 
 // 流量統計（GoatCounter）：註冊後把代碼填在這裡，例如 "cooistudio"
-const GC_CODE = "";
+const GC_CODE = "cooistudio";
 if (GC_CODE) { const g = document.createElement('script'); g.async = true; g.src = 'https://gc.zgo.at/count.js';
   g.dataset.goatcounter = 'https://' + GC_CODE + '.goatcounter.com/count'; document.head.appendChild(g); }
 function gcEvent(path, title){ try { if (window.goatcounter && goatcounter.count) goatcounter.count({ path, title, event: true }); } catch(e){} }
