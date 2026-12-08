@@ -101,6 +101,9 @@ section.contact{padding:72px 0;text-align:center}
 .contact .lead{color:#d9cfc4}
 .contact .eyebrow{color:#f0a57f}
 .contact .mail{margin-top:14px;font-size:16px;letter-spacing:.02em;color:#d9cfc4;user-select:all}
+.pdate{margin-left:12px;padding:1px 10px;border:1px solid currentColor;border-radius:999px;font-weight:500;letter-spacing:.04em;opacity:.85}
+.card .cdate{float:right;font-size:13px;color:var(--sub);font-weight:400;margin-top:3px}
+.cards .card div{overflow:hidden}
 section.ask{padding:72px 0 80px;text-align:center}
 .ask .box{background:var(--paper);border:1px solid var(--line);border-radius:24px;padding:36px 20px;max-width:720px;margin:0 auto}
 .ask ol{text-align:left;max-width:440px;margin:18px auto 26px;padding-left:22px;color:var(--sub)}
@@ -135,16 +138,16 @@ footer{padding:28px 0 40px;text-align:center;font-size:13px;color:var(--sub)}
   <h1>五個小東西，<br>想先聽聽你的意見</h1>
   <p>這是我自己畫、自己設計的作品。如果想要的人夠多，就會開始打樣生產。喜歡哪一款、覺得多少錢合理，都歡迎寫信告訴我。</p>
   <div class="cards">
-    <a class="card" href="#mimi"><img class="fit" src="img/mimi_colors.jpg" alt="瞇瞇 MIMI 四款配色"><div><b>瞇瞇 MIMI 公仔</b><span>手繪角色・4 款配色・高 10 cm</span></div></a>
-    <a class="card" href="#dock"><img src="img/dock_desk_both.jpg" alt="SLOPE DOCK 兩款放在桌上"><div><b>SLOPE DOCK</b><span>斜面筆電擴充座・自帶副螢幕</span></div></a>
-    <a class="card" href="#plug"><img src="img/port_a.jpg" alt="PLUG STAND 四色防塵塞"><div><b>PLUG STAND</b><span>USB-C 防塵塞・小指托・手機支架</span></div></a>
-    <a class="card" href="#walker"><img src="img/walker_front.jpg" alt="打工仔的一天" style="object-position:50% 62%"><div><b>打工仔的一天</b><span>夾在螢幕上・看打工仔走路就知道幾點下班</span></div></a>
-    <a class="card" href="#bolt"><img src="img/neck_stone.jpg" alt="BOLT 閃電項鍊" style="object-position:50% 45%"><div><b>BOLT 閃電項鍊</b><span>幾何閃電墜子・淺藍方形寶石・皮繩</span></div></a>
+    <a class="card" href="#mimi"><img class="fit" src="img/mimi_colors.jpg" alt="瞇瞇 MIMI 四款配色"><div><b>瞇瞇 MIMI 公仔</b><time class="cdate" datetime="2026-11-26">2026/11/26</time><span>手繪角色・4 款配色・高 10 cm</span></div></a>
+    <a class="card" href="#dock"><img src="img/dock_desk_both.jpg" alt="SLOPE DOCK 兩款放在桌上"><div><b>SLOPE DOCK</b><time class="cdate" datetime="2026-11-26">2026/11/26</time><span>斜面筆電擴充座・自帶副螢幕</span></div></a>
+    <a class="card" href="#plug"><img src="img/port_a.jpg" alt="PLUG STAND 四色防塵塞"><div><b>PLUG STAND</b><time class="cdate" datetime="2026-11-30">2026/11/30</time><span>USB-C 防塵塞・小指托・手機支架</span></div></a>
+    <a class="card" href="#walker"><img src="img/walker_front.jpg" alt="打工仔的一天" style="object-position:50% 62%"><div><b>打工仔的一天</b><time class="cdate" datetime="2026-12-04">2026/12/04</time><span>夾在螢幕上・看打工仔走路就知道幾點下班</span></div></a>
+    <a class="card" href="#bolt"><img src="img/neck_stone.jpg" alt="BOLT 閃電項鍊" style="object-position:50% 45%"><div><b>BOLT 閃電項鍊</b><time class="cdate" datetime="2026-12-07">2026/12/07</time><span>幾何閃電墜子・淺藍方形寶石・皮繩</span></div></a>
   </div>
 </div></section>
 
 <section class="prod" id="mimi"><div class="wrap">
-  <div class="eyebrow">01 ・ FIGURE</div>
+  <div class="eyebrow">01 ・ FIGURE<time class="pdate" datetime="2026-11-26">2026/11/26</time></div>
   <h2>瞇瞇 MIMI</h2>
   <p class="lead">從手稿長出來的貓。永遠瞇著眼，好像什麼事都不太在意，放在桌上陪你上班剛好。</p>
   <div class="split">
@@ -182,7 +185,7 @@ footer{padding:28px 0 40px;text-align:center;font-size:13px;color:var(--sub)}
 </div></section>
 
 <section class="prod dock" id="dock"><div class="wrap">
-  <div class="eyebrow">02 ・ DOCK</div>
+  <div class="eyebrow">02 ・ DOCK<time class="pdate" datetime="2026-11-26">2026/11/26</time></div>
   <h2>SLOPE DOCK</h2>
   <p class="lead">把筆電墊高 12°，打字更順手。前面一條副螢幕顯示時間、CPU、充電瓦數；所有線都插在後面，桌上只剩一台筆電。</p>
   <div class="tabs" role="tablist" id="tabs">
@@ -211,7 +214,7 @@ footer{padding:28px 0 40px;text-align:center;font-size:13px;color:var(--sub)}
 </div></section>
 
 <section class="prod plug" id="plug"><div class="wrap">
-  <div class="eyebrow">03 ・ ACCESSORY</div>
+  <div class="eyebrow">03 ・ ACCESSORY<time class="pdate" datetime="2026-11-30">2026/11/30</time></div>
   <h2>PLUG STAND</h2>
   <p class="lead">插在 USB-C 孔上的矽膠防塵塞，順便當小指托；進階款還能翻開，變成看影片的手機支架。</p>
   <div class="tabs" id="ptabs" style="margin-bottom:8px">
@@ -230,7 +233,7 @@ footer{padding:28px 0 40px;text-align:center;font-size:13px;color:var(--sub)}
 </div></section>
 
 <section class="prod" id="walker" style="background:var(--paper);border-top:1px solid var(--line)"><div class="wrap">
-  <div class="eyebrow">04 ・ DESK TOY</div>
+  <div class="eyebrow">04 ・ DESK TOY<time class="pdate" datetime="2026-12-04">2026/12/04</time></div>
   <h2>打工仔的一天</h2>
   <p class="lead">夾在螢幕上方的一條小軌道。早上 9 點打工仔從公司出發，每 5 分鐘走一小步，中午在便當攤坐下休息，18 點走到家門口。抬頭看一眼，就知道今天還剩多少。</p>
   <div class="wk-anim" aria-label="動畫示意：打工仔從公司走回家">
@@ -315,7 +318,7 @@ footer{padding:28px 0 40px;text-align:center;font-size:13px;color:var(--sub)}
 </div></section>
 
 <section class="prod dock" id="bolt"><div class="wrap">
-  <div class="eyebrow">05 ・ JEWELRY</div>
+  <div class="eyebrow">05 ・ JEWELRY<time class="pdate" datetime="2026-12-07">2026/12/07</time></div>
   <h2>BOLT 閃電項鍊</h2>
   <p class="lead">一道折線閃電，中間夾著一顆淺藍色長方形寶石。線條俐落、不花俏，配針織衫或襯衫都好搭，男生女生都能戴。</p>
   <button class="main-img"><img src="img/neck_dark.jpg" alt="BOLT 閃電項鍊 產品照" style="width:100%;max-height:760px;object-fit:cover"></button>
