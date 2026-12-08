@@ -96,6 +96,22 @@ h2{font-size:clamp(26px,4.4vw,38px);margin:4px 0 8px;line-height:1.25}
 #bolt .bolt-g button{background:none}
 #bolt .bolt-g img{aspect-ratio:4/5;object-fit:cover;object-position:50% 100%}
 @media (max-width:760px){#bolt .bolt-g{grid-template-columns:1fr 1fr}}
+.pact{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 22px}
+.pact button{font:inherit;font-size:15px;border-radius:999px;padding:7px 16px;cursor:pointer;border:1px solid var(--line);background:var(--paper);color:var(--ink)}
+.pact .want{background:var(--accent);border-color:var(--accent);color:#fff}
+.pact .want.on{background:#fff;color:var(--accent)}
+.dock .pact .share{background:transparent;color:var(--dark-ink);border-color:#4a4b52}
+.toast{position:fixed;left:50%;bottom:28px;transform:translateX(-50%);background:var(--ink);color:#fff;padding:10px 18px;border-radius:999px;font-size:15px;z-index:60;opacity:0;transition:opacity .2s;pointer-events:none}
+.toast.on{opacity:1}
+.gallery button,.main-img,.card,.viewer{position:relative}
+.gallery button::after,.main-img::after,.card::before,.viewer::after{content:"概念示意";position:absolute;left:10px;top:10px;font-size:12px;line-height:1;padding:5px 9px;border-radius:999px;background:rgba(0,0,0,.45);color:#fff;letter-spacing:.06em;pointer-events:none;z-index:2}
+section.about{padding:72px 0 24px}
+.about-in{display:grid;grid-template-columns:120px 1fr;gap:32px;align-items:start;max-width:860px;margin:0 auto}
+.about-logo{width:100%;max-width:110px;height:auto;margin-top:8px}
+.about p{color:var(--sub);font-size:16px;margin:0 0 12px}
+.skills{list-style:none;padding:0;margin:16px 0 0;display:flex;flex-wrap:wrap;gap:8px}
+.skills li{font-size:14px;padding:4px 12px;border:1px solid var(--line);border-radius:999px;background:var(--paper)}
+@media (max-width:760px){.about-in{grid-template-columns:1fr;gap:12px}.about-logo{max-width:56px}}
 section.contact{padding:72px 0;text-align:center}
 .contact .box{background:var(--ink);color:var(--paper);border-radius:24px;padding:36px 20px;max-width:720px;margin:0 auto}
 .contact .lead{color:#d9cfc4}
@@ -149,6 +165,7 @@ footer{padding:28px 0 40px;text-align:center;font-size:13px;color:var(--sub)}
 <section class="prod" id="mimi"><div class="wrap">
   <div class="eyebrow">01 ・ FIGURE<time class="pdate" datetime="2026-11-26">2026/11/26</time></div>
   <h2>瞇瞇 MIMI</h2>
+  <div class="pact"><button class="want" data-p="mimi" type="button">♡ 我想要</button><button class="share" data-p="mimi" type="button">🔗 複製連結</button></div>
   <p class="lead">從手稿長出來的貓。永遠瞇著眼，好像什麼事都不太在意，放在桌上陪你上班剛好。</p>
   <div class="split">
     <div>
@@ -187,6 +204,7 @@ footer{padding:28px 0 40px;text-align:center;font-size:13px;color:var(--sub)}
 <section class="prod dock" id="dock"><div class="wrap">
   <div class="eyebrow">02 ・ DOCK<time class="pdate" datetime="2026-11-26">2026/11/26</time></div>
   <h2>SLOPE DOCK</h2>
+  <div class="pact"><button class="want" data-p="dock" type="button">♡ 我想要</button><button class="share" data-p="dock" type="button">🔗 複製連結</button></div>
   <p class="lead">把筆電墊高 12°，打字更順手。前面一條副螢幕顯示時間、CPU、充電瓦數；所有線都插在後面，桌上只剩一台筆電。</p>
   <div class="tabs" role="tablist" id="tabs">
     <button role="tab" aria-selected="true" data-v="a">A 工業石墨</button>
@@ -216,6 +234,7 @@ footer{padding:28px 0 40px;text-align:center;font-size:13px;color:var(--sub)}
 <section class="prod plug" id="plug"><div class="wrap">
   <div class="eyebrow">03 ・ ACCESSORY<time class="pdate" datetime="2026-11-30">2026/11/30</time></div>
   <h2>PLUG STAND</h2>
+  <div class="pact"><button class="want" data-p="plug" type="button">♡ 我想要</button><button class="share" data-p="plug" type="button">🔗 複製連結</button></div>
   <p class="lead">插在 USB-C 孔上的矽膠防塵塞，順便當小指托；進階款還能翻開，變成看影片的手機支架。</p>
   <div class="tabs" id="ptabs" style="margin-bottom:8px">
     <a href="#plug-a" style="text-decoration:none"><button tabindex="-1" aria-selected="true">A 防塵塞</button></a>
@@ -235,6 +254,7 @@ footer{padding:28px 0 40px;text-align:center;font-size:13px;color:var(--sub)}
 <section class="prod" id="walker" style="background:var(--paper);border-top:1px solid var(--line)"><div class="wrap">
   <div class="eyebrow">04 ・ DESK TOY<time class="pdate" datetime="2026-12-04">2026/12/04</time></div>
   <h2>打工仔的一天</h2>
+  <div class="pact"><button class="want" data-p="walker" type="button">♡ 我想要</button><button class="share" data-p="walker" type="button">🔗 複製連結</button></div>
   <p class="lead">夾在螢幕上方的一條小軌道。早上 9 點打工仔從公司出發，每 5 分鐘走一小步，中午在便當攤坐下休息，18 點走到家門口。抬頭看一眼，就知道今天還剩多少。</p>
   <div class="wk-anim" aria-label="動畫示意：打工仔從公司走回家">
     <svg viewBox="0 0 1000 300" role="img">
@@ -320,6 +340,7 @@ footer{padding:28px 0 40px;text-align:center;font-size:13px;color:var(--sub)}
 <section class="prod dock" id="bolt"><div class="wrap">
   <div class="eyebrow">05 ・ JEWELRY<time class="pdate" datetime="2026-12-07">2026/12/07</time></div>
   <h2>BOLT 閃電項鍊</h2>
+  <div class="pact"><button class="want" data-p="bolt" type="button">♡ 我想要</button><button class="share" data-p="bolt" type="button">🔗 複製連結</button></div>
   <p class="lead">一道折線閃電，中間夾著一顆淺藍色長方形寶石。線條俐落、不花俏，配針織衫或襯衫都好搭，男生女生都能戴。</p>
   <button class="main-img"><img src="img/neck_dark.jpg" alt="BOLT 閃電項鍊 產品照" style="width:100%;max-height:760px;object-fit:cover"></button>
   <div class="split" style="margin-top:24px;align-items:start">
@@ -463,6 +484,30 @@ document.getElementById('plug-list').innerHTML = Object.entries(PLUG).map(([v,P]
   const b = document.getElementById('mailBtn');
   b.href = 'mailto:' + m + '?subject=' + encodeURIComponent('合作洽詢：');
   document.getElementById('mailTxt').textContent = m; })();
+
+
+// 流量統計（GoatCounter）：註冊後把代碼填在這裡，例如 "cooistudio"
+const GC_CODE = "";
+if (GC_CODE) { const g = document.createElement('script'); g.async = true; g.src = 'https://gc.zgo.at/count.js';
+  g.dataset.goatcounter = 'https://' + GC_CODE + '.goatcounter.com/count'; document.head.appendChild(g); }
+function gcEvent(path, title){ try { if (window.goatcounter && goatcounter.count) goatcounter.count({ path, title, event: true }); } catch(e){} }
+
+const toast = document.createElement('div'); toast.className = 'toast'; document.body.appendChild(toast);
+function say(t){ toast.textContent = t; toast.classList.add('on'); clearTimeout(say.t); say.t = setTimeout(() => toast.classList.remove('on'), 1800); }
+const NAMES = { mimi:'瞇瞇 MIMI 公仔', dock:'SLOPE DOCK', plug:'PLUG STAND', walker:'打工仔的一天', bolt:'BOLT 閃電項鍊' };
+function wanted(){ try { return JSON.parse(localStorage.getItem('wanted') || '{}'); } catch(e){ return {}; } }
+document.querySelectorAll('.pact .want').forEach(b => { if (wanted()[b.dataset.p]) { b.classList.add('on'); b.textContent = '♥ 已記下'; } });
+document.addEventListener('click', e => {
+  const w = e.target.closest('.pact .want');
+  if (w) { const id = w.dataset.p, m = wanted();
+    if (!m[id]) { gcEvent('want-' + id, '想要：' + NAMES[id]); m[id] = 1; try { localStorage.setItem('wanted', JSON.stringify(m)); } catch(_){} }
+    w.classList.add('on'); w.textContent = '♥ 已記下'; say('收到！謝謝你喜歡 ' + NAMES[id]); return; }
+  const sh = e.target.closest('.pact .share');
+  if (sh) { const url = location.origin + location.pathname + '#' + sh.dataset.p;
+    gcEvent('share-' + sh.dataset.p, '複製連結：' + NAMES[sh.dataset.p]);
+    const done = () => say('已複製連結'), fail = () => { prompt('複製這個連結：', url); };
+    if (navigator.clipboard) navigator.clipboard.writeText(url).then(done, fail); else fail(); }
+});
 
 // 點圖放大
 const lb = document.getElementById('lb');
